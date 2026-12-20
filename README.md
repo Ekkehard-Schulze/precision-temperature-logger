@@ -116,8 +116,9 @@ Adafruit #6482, or 7Semi SKU ES-12286 or, https://www.pcbway.com/project/sharepr
 * [Adafruit (#6482)](https://www.adafruit.com/product/6482)
 * [7Semi (SKU: ES-12286)](https://evelta.com/7semi-tmp119-high-accuracy-digital-temperature-sensor-mini-module-i2c-0-08-c-qwiic/)
 *  https://www.pcbway.com/project/shareproject/[FPCB_version]_Precision_thermometer_humidity_sensor_with_digital_I2C_interfac_736a557b.html.
-
 * [PCBWay (FPCB Precision Thermometer + Humidity Sensor)](https://pcbway.com[FPCB_version]_Precision_thermometer_humidity_sensor_with_digital_I2C_interfac_736a557b.html)
+* [PCBWay (FPCB Precision Thermometer + Humidity Sensor)](https://pcbway.com/project/shareproject/%5BFPCB_version%5D_Precision_thermometer_humidity_sensor_with_digital_I2C_interfac_736a557b.html
+)
 
 
 User manual
