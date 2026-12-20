@@ -102,7 +102,7 @@ up to 158 seconds per year**.
     This firmware is more complex and requires you to select sensors by uncommenting "#define" statements in the C source code. While different sensor types can be mixed, memory limitations mean that only certain combinations of options can be joined in one firmware version. **The firmware then automatically discovers the connected sensors on startup.**
 > ⚠️ **Tip:** If you need more than four temperature sensors, use 1-Wire models.
 
-13. You may like to try the newer and software compatible sensor type TMP119.
+15. You may like to try the newer and software compatible sensor type TMP119.
 **TMP119 has a higher accuracy(±0.03&nbsp;°C (typical) from 0&nbsp;°C to 45&nbsp;°C**
 and ±0.08&nbsp;°C (maximum) from 0&nbsp;°C to 45&nbsp;°C), but is only available in the 
 YBG0006 'Die Size Ball Grid Array' package, which doesn't match our boards layout.
