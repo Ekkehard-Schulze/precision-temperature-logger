@@ -111,13 +111,11 @@ for which the 2.1&nbsp;mm x 2.1&nbsp;mm sized WSON package size is too large. Br
 Adafruit #6482, or 7Semi SKU ES-12286 or, https://www.pcbway.com/project/shareproject/[FPCB_version]_Precision_thermometer_humidity_sensor_with_digital_I2C_interfac_736a557b.html.
 
 
-16. You may want to try the newer, software-compatible **TMP119** sensor. The TMP119 offers higher accuracy (±0.03 °C typical and ±0.08 °C maximum from 0 °C to 45 °C), but it is only available in the YBG0006 Die-Size Ball Grid Array (DSBGA) package, which does not match our board's layout. 
-
-Remarkably, the die size of the TMP119 is just 1.5 mm × 1.0 mm, making it suitable for laboratory applications where the 2.1 mm × 2.1 mm WSON package is too large. Breakout boards are available from several sources, such as:
+16. You may want to try the newer, software-compatible **TMP119** sensor. The TMP119 offers higher accuracy (±0.03 °C typical and ±0.08 °C maximum from 0 °C to 45 °C), but it is only available in the YBG0006 Die-Size Ball Grid Array (DSBGA) package, which does not match our board's layout. Remarkably, the die size of the TMP119 is just 1.5 mm × 1.0 mm, making it suitable for laboratory applications where the 2.1 mm × 2.1 mm WSON package is too large. Breakout boards are available from several sources, such as:
 
 * [Adafruit (#6482)](https://www.adafruit.com/product/6482)
 * [7Semi (SKU: ES-12286)](https://evelta.com/7semi-tmp119-high-accuracy-digital-temperature-sensor-mini-module-i2c-0-08-c-qwiic/)
-* [PCBWay (FPCB Precision Thermometer + Humidity Sensor)](https://pcbway.com[FPCB_version]_Precision_thermometer_humidity_sensor_with_digital_I2C_interfac_736a557b.html)
+* [PCBWay (FPCB Precision Thermometer + Humidity Sensor)](https://pcbway.com%5BFPCB_version%5D_Precision_thermometer_humidity_sensor_with_digital_I2C_interfac_736a557b.html)
 
 
 User manual
