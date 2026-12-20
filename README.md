@@ -107,8 +107,8 @@ up to 158 seconds per year**.
 and ±0.08&nbsp;°C (maximum) from 0&nbsp;°C to 45&nbsp;°C), but is only available in the 
 YBG0006 'Die Size Ball Grid Array' package, which doesn't match our boards layouts.
 Remarkably, the die size of TMP119 is just 1.5&nbsp;mm x 1.0&nbsp;mm. This allows laboratory applications,
-for which the 2.1&nbsp;mm x 2.1&nbsp;mm sized WSON package size is too large. A breakout board is available as 
-Adafruit #6482, or, as https://www.pcbway.com/project/shareproject/[FPCB_version]_Precision_thermometer_humidity_sensor_with_digital_I2C_interfac_736a557b.html.
+for which the 2.1&nbsp;mm x 2.1&nbsp;mm sized WSON package size is too large. Breakout boards are available, e.g. 
+Adafruit #6482, or 7Semi SKU ES-12286 or, https://www.pcbway.com/project/shareproject/[FPCB_version]_Precision_thermometer_humidity_sensor_with_digital_I2C_interfac_736a557b.html.
 
 
 User manual
