@@ -82,7 +82,7 @@ up to 158 seconds per year**.
    * Re-wire one LED
    * Add pull-up resistors for I2C and 1-Wire bus
    * Add a voltage divider for battery monitoring
-   * Integrate a DS3231 RTC and TMP117 sensors 
+   * Integrate a DS3231 RTC and TMP117A sensors 
 
 5. To meet **alternative research requirements**, we offer a specialized firmware version that supports a wider range of sensor types:
     * TMP117 and TMP119 (accuracy not worse than ±0.1&nbsp;°C from –20&nbsp;°C to +50&nbsp;°C, NIST-traceable)
