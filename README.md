@@ -77,6 +77,7 @@ up to 158 seconds per year**.
 4. **SparkFun OpenLog (DEV-15164 DEV-13712) compatibility**.
    Our firmware supports this board with advanced hardware modifications. The following steps require precise trace cutting and microscopic soldering, ideally performed by an electronics technician:
    * Flash the firmware via an ISP programmer
+   * Flash fuses for 8 MHz internal clock
    * Break out the I2C-bus and INT0
    * Re-wire one LED
    * Add pull-up resistors for I2C and 1-Wire bus
@@ -177,7 +178,7 @@ deteriorates it. The scale is mm.
 \
 ![Openlog adaption](https://github.com/Ekkehard-Schulze/precision-temperature-logger/blob/main/images/Openlog_adaption_2.jpg)
 
-However, adaption of an Openlog board for this firmware requires advanced hardware modifications. See point 11 in the __Notes__ section above.
+However, adaption of an Openlog board for this firmware requires advanced hardware modifications. See point 13 in the __Notes__ section above.
 \
 \
 \
