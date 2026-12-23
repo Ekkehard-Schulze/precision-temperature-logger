@@ -48,18 +48,16 @@ Notes
 1. The number of LED blinks following the first three blinks **reports the
    number of sensors detected.**
 
-1. For measurements in **wet, salty or corrosive environments** you
-must cover all exposed sensor board conductive surfaces with a high 
-quality polyepoxide (cured epoxy resin).
+1. For measurements in **wet, salty, or corrosive environments**, you must cover all exposed conductive surfaces on the sensor board with a high-quality polyepoxide (cured epoxy resin).
 
 2. The main printed circuit board must be coated for **water resistance** if used in humid conditions. 
 We applied the acrylic protective lacquer "PLASTIK 70" from https://www.kontaktchemie.com to operate the device in a 2&nbsp;°C incubator. 
 
-2. The logger can be **operated** at temperatures between **-20&nbsp;°C to +50&nbsp;°C**.
+2. The logger can be **operated** at temperatures between **-20&nbsp;°C and +50&nbsp;°C**.
 
-2. **Charging** must be done between **0&nbsp;°C to 45&nbsp;°C**, best at room temperature.
+2. **Charging** must be done between **0&nbsp;°C and 45&nbsp;°C**, best at room temperature.
 
-2. **Replace R0** on the Adafruit Feather 32u4 Adalogger 2795 with a 2.2k SMD resistor **for a 400 mA charging current**; otherwise, it defaults to 100 mA, taking four times longer to charge. 
+2. **Replace R0** on the Adafruit Feather 32u4 Adalogger 2795 with a 2.2 kΩ SMD resistor **for a 400 mA charging current**; otherwise, it defaults to 100 mA, taking four times longer to charge. 
 
 2. TMP117 product versions **TMP117N and TMP117M are slightly 
 less accurate** than TMP117A.
