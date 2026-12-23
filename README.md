@@ -102,15 +102,6 @@ up to 158 seconds per year**.
     This firmware is more complex and requires you to select sensors by uncommenting "#define" statements in the C source code. While different sensor types can be mixed, memory limitations mean that only certain combinations of options can be joined in one firmware version. **The firmware then automatically discovers the connected sensors on startup.**
 > ⚠️ **Tip:** If you need more than four temperature sensors, use 1-Wire models.
 
-15. You may like to try the newer and software compatible sensor type TMP119.
-**TMP119 has a higher accuracy (±0.03&nbsp;°C (typical) from 0&nbsp;°C to 45&nbsp;°C**
-and ±0.08&nbsp;°C (maximum) from 0&nbsp;°C to 45&nbsp;°C), but is only available in the 
-YBG0006 'Die Size Ball Grid Array' package, which doesn't match our boards layouts.
-Remarkably, the die size of TMP119 is just 1.5&nbsp;mm x 1.0&nbsp;mm. This allows laboratory applications,
-for which the 2.1&nbsp;mm x 2.1&nbsp;mm sized WSON package size is too large. Breakout boards are available, e.g. 
-Adafruit #6482, or 7Semi SKU ES-12286 or, https://www.pcbway.com/project/shareproject/[FPCB_version]_Precision_thermometer_humidity_sensor_with_digital_I2C_interfac_736a557b.html.
-
-
 16. You may want to try the newer, software-compatible **TMP119** sensor. The **TMP119 offers higher accuracy (±0.03 °C typical and ±0.08 °C maximum from 0 °C to 45 °C)**, but it is only available in the YBG0006 Die-Size Ball Grid Array (DSBGA) package, which does not match our board's layout. Remarkably, the die size of the TMP119 is just 1.5 mm × 1.0 mm, making it suitable for laboratory applications where the 2.1 mm × 2.1 mm WSON package is too large. Breakout boards are available from several sources, such as:
 
 * [Adafruit (#6482)](https://www.adafruit.com/product/6482)
