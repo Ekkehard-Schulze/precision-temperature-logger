@@ -53,7 +53,7 @@
 
   ------------
   Program Flow
-  -------------
+  ------------
   If you power the logger up, it starts and checks the battery. 
   If the green LED flashes three times, the battery voltage is above 
   the threshold defined in "mv_Batt_thresh_RedFlash_on_Startup" and you are good to go.
