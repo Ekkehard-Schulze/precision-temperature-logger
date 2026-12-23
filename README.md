@@ -42,7 +42,8 @@ This repository contains the complete hardware, enclosure, and software files fo
 
 Notes
 -----
-1. On startup, the first three LED blinks **report the battery status**. Greed means 'good to go for at least a few days', red means that you have to charge before the next usage.
+1. On startup, the first three LED blinks **report the battery status**: green indicates it is good to go for at least a few days, while red means you need to charge it before the next use.
+
 
 1. The number of LED blinks following the firt three blinks **reports the
    number of sensors detected.**
