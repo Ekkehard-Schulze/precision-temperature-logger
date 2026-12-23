@@ -102,7 +102,7 @@ up to 158 seconds per year**.
     This firmware is more complex and requires you to select sensors by uncommenting "#define" statements in the C source code. While different sensor types can be mixed, memory limitations mean that only certain combinations of options can be joined in one firmware version. **The firmware then automatically discovers the connected sensors on startup.**
 > ⚠️ **Tip:** If you need more than four temperature sensors, use 1-Wire models.
 
-16. You may want to try the newer, software-compatible **TMP119** sensor. The **TMP119 offers higher accuracy (±0.03 °C typical and ±0.08 °C maximum from 0 °C to 45 °C)**, but it is only available in the YBG0006 Die-Size Ball Grid Array (DSBGA) package, which does not match our board's layout. Remarkably, the die size of the TMP119 is just 1.5 mm × 1.0 mm, making it suitable for laboratory applications where the 2.1 mm × 2.1 mm WSON package is too large. Breakout boards are available from several sources, such as:
+15. You may want to try the newer, software-compatible **TMP119** sensor. The **TMP119 offers higher accuracy (±0.03 °C typical and ±0.08 °C maximum from 0 °C to 45 °C)**, but it is only available in the YBG0006 Die-Size Ball Grid Array (DSBGA) package, which does not match our board's layout. Remarkably, the die size of the TMP119 is just 1.5 mm × 1.0 mm, making it suitable for laboratory applications where the 2.1 mm × 2.1 mm WSON package is too large. Breakout boards are available from several sources, such as:
 
 * [Adafruit (#6482)](https://www.adafruit.com/product/6482)
 * [7Semi (SKU: ES-12286)](https://evelta.com/7semi-tmp119-high-accuracy-digital-temperature-sensor-mini-module-i2c-0-08-c-qwiic/)
