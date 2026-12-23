@@ -45,7 +45,7 @@ Notes
 1. On startup, the first three LED blinks **report the battery status**: green indicates it is good to go for at least a few days, while red means you need to charge it before the next use.
 
 
-1. The number of LED blinks following the firt three blinks **reports the
+1. The number of LED blinks following the first three blinks **reports the
    number of sensors detected.**
 
 1. For measurements in **wet, salty or corrosive environments** you
