@@ -222,7 +222,7 @@ String Separator = "\t";                              // .tsv .csv table separat
 // https://github.com/adafruit/Adafruit-DS3231-Precision-RTC-FeatherWing-PCB
 // https://learn.adafruit.com/adafruit-ds3231-precision-rtc-breakout/
 #warning "Adafruit Feather Logger m32u4 selected"
-#define mv_Batt_thresh_RedFlash_on_Startup 3750      // optische Warnung beim Einschalten : 3 x rot blinken
+#define mv_Batt_thresh_RedFlash_on_Startup 3750      // visual warning on power-on: blink red 3 times
 String LoggerName = "Feather_1";
 #define OFF_mV_threshold 3500 // this is for LiION
 #define wakePin 0         //use interrupt 2 (pin 0) and run function wakeUp when pin 0 gets LOW
@@ -231,7 +231,7 @@ String LoggerName = "Feather_1";
 #ifdef include_1wire
 OneWire  ds(5);   //  PortPin für 1Wire BUS 1Wire-BUS, a 4.7K resistor to Vcc is necessary
 #endif
-const int chipSelect = 4; // CS SD Karte
+const int chipSelect = 4; // CS SD card
 #define LEDredOn    digitalWrite(ledRedPin, HIGH);
 #define LEDgreenOn  digitalWrite(ledGreenPin, HIGH);
 #define LEDredOff    digitalWrite(ledRedPin, LOW);
@@ -260,15 +260,15 @@ int BatteriePin = 9;
 // Bootloader: Yes (Uart  0)
 // Baud rate: standard
 #warning "Openlog m328p selected"
-#define mv_Batt_thresh_RedFlash_on_Startup 3730      // optische Warnung beim Einschalten : 3 x rot blinken
+#define mv_Batt_thresh_RedFlash_on_Startup 3730      // visual warning on power-on: blink red 3 times
 String LoggerName = "Openlog_1";
 #define wakePin 2         //use interrupt 0 (INT0, port PD2) and run function wakeUp when pin gets LOW. rem: A3 did NOT work
-#define ledRedPin  9        //rote LED, blue in original design, rewire PCB!, originally pin 13, which is SPI clk, not good for low power
+#define ledRedPin  9        //red LED, blue in original design, rewire PCB!, originally pin 13, which is SPI clk, not good for low power
 #define ledGreenPin 5         //green LED
 #ifdef include_1wire
 OneWire  ds(4);  //  PortPin für 1Wire BUS 1Wire-BUS, a 4.7K resistor to Vcc is necessary
 #endif
-const int chipSelect = 10; // CS SD Karte
+const int chipSelect = 10; // CS SD card
 #define LEDredOn    digitalWrite(ledRedPin, HIGH);
 #define LEDgreenOn  digitalWrite(ledGreenPin, HIGH);
 #define LEDredOff    digitalWrite(ledRedPin, LOW);
@@ -299,7 +299,7 @@ int BatteriePin = 15;
 #if !defined(F_CPU) || (F_CPU != 8000000L)
   #error "HELDT logger requires to select 8 MHz system clock in Mightycore."
 #endif
-#define mv_Batt_thresh_RedFlash_on_Startup 3750      // optische Warnung beim Einschalten : 3 x rot blinken
+#define mv_Batt_thresh_RedFlash_on_Startup 3750      // visual warning on power-on: blink red 3 times
 String LoggerName = "Heldt_Log";
 #define OFF_mV_threshold 3550  // this is for LiION or LiPO
 #define wakePin 10         // D2 use interrupt 0 INT0 (TQFP pin 11) and run function wakeUp when pin gets LOW
@@ -312,7 +312,7 @@ String LoggerName = "Heldt_Log";
 #ifdef include_1wire
 OneWire  ds(3);  // B3  PortPin für 1Wire BUS 1Wire-BUS, a 4.7K resistor to Vcc is necessary
 #endif
-const int chipSelect = 4; // B4 CS SD Karte
+const int chipSelect = 4; // B4 CS SD card
 int BatteriePin = 24;      // PA0 = Pin24 = ADC0
 #define GOTO_SLEEP LowPower.powerDown(SLEEP_FOREVER, ADC_OFF, BOD_OFF);           //arduino enters sleep mode here
 #if defined (__AVR_ATmega324P__) ||  defined (__AVR_ATmega644P__) || defined (__AVR_ATmega1284P__)
@@ -328,16 +328,16 @@ int BatteriePin = 24;      // PA0 = Pin24 = ADC0
 // add DS3231 clock and 5 Volt SD-card socket to:
 // https://docs.arduino.cc/hardware/nano/
 #warning "Arduino Nano m328p selected"
-#define mv_Batt_thresh_RedFlash_on_Startup 3750      // optische Warnung beim Einschalten : 3 x rot blinken
+#define mv_Batt_thresh_RedFlash_on_Startup 3750      // visual warning on power-on: blink red 3 times
 String LoggerName = "ArduNano";
 #define OFF_mV_threshold 3550 // this is for LiION or LiPO
 #define wakePin 2         //use interrupt 0 (INT0, port PD2) and run function wakeUp when pin gets LOW, rem: A3 did NOT work
-#define ledRedPin  9        //rote LED, rewire PCB!, originally pin 13, which is SPI clk, not good for low power
+#define ledRedPin  9        //red LED, rewire PCB!, originally pin 13, which is SPI clk, not good for low power
 #define ledGreenPin 5         //green LED
 #ifdef include_1wire
 OneWire  ds(4);  //  PortPin für 1Wire BUS 1Wire-BUS, a 4.7K resistor to Vcc is necessary
 #endif
-const int chipSelect = 10; // CS SD Karte
+const int chipSelect = 10; // CS SD card
 #define LEDredOn    digitalWrite(ledRedPin, HIGH);
 #define LEDgreenOn  digitalWrite(ledGreenPin, HIGH);
 #define LEDredOff    digitalWrite(ledRedPin, LOW);
@@ -359,16 +359,16 @@ int BatteriePin = 15;
 // convert to DS3231 clock:
 // https://www.adafruit.com/product/114
 #warning "Arduino Uno  m328p selected"
-#define mv_Batt_thresh_RedFlash_on_Startup 3750      // optische Warnung beim Einschalten : 3 x rot blinken
+#define mv_Batt_thresh_RedFlash_on_Startup 3750      // visual warning on power-on: blink red 3 times
 String LoggerName = "Arduino_5_Volt_Testbed";
 #define OFF_mV_threshold 0 // this is for USB power
 #define wakePin 2         //use interrupt 0 (INT0, port PD2) and run function wakeUp when pin gets LOW, rem: A3 did NOT work
-#define ledRedPin  16        //rote LED logger shield
-#define ledGreenPin 3         //grüne LED logger shield
+#define ledRedPin  16        //red LED logger shield
+#define ledGreenPin 3         //green LED logger shield
 #ifdef include_1wire
 OneWire  ds(17);  //  PortPin für 1Wire BUS 1Wire-BUS, a 4.7K resistor to Vcc is necessary
 #endif
-const int chipSelect = 10; // CS SD Karte
+const int chipSelect = 10; // CS SD card
 #define LEDredOn    digitalWrite(ledRedPin, HIGH);
 #define LEDgreenOn  digitalWrite(ledGreenPin, HIGH);
 #define LEDredOff    digitalWrite(ledRedPin, LOW);
@@ -401,16 +401,16 @@ int BatteriePin = 15;
 #if !defined(F_CPU) || (F_CPU != 8000000L)
   #error "3.3 Volt Arduino requires selecting an 8 MHz system clock in Minicore."
 #endif
-#define mv_Batt_thresh_RedFlash_on_Startup 3591      // optische Warnung beim Einschalten : 3 x rot blinken
+#define mv_Batt_thresh_RedFlash_on_Startup 3591      // visual warning on power-on: blink red 3 times
 String LoggerName = "Arduino_Log";
 #define OFF_mV_threshold 3500 // this is for LiION or LiPO
 #define wakePin 2         //use interrupt 0 (INT0, port PD2) and run function wakeUp when pin gets LOW. rem: A3 did NOT work
-#define ledRedPin  16        //rote LED logger shield
-#define ledGreenPin 3         //grüne LED logger shield
+#define ledRedPin  16        //red LED logger shield
+#define ledGreenPin 3         //green LED logger shield
 #ifdef include_1wire
 OneWire  ds(17);  //  PortPin für 1Wire BUS 1Wire-BUS, a 4.7K resistor to Vcc is necessary
 #endif
-const int chipSelect = 10; // CS SD Karte
+const int chipSelect = 10; // CS SD card
 #define LEDredOn    digitalWrite(ledRedPin, HIGH);
 #define LEDgreenOn  digitalWrite(ledGreenPin, HIGH);
 #define LEDredOff    digitalWrite(ledRedPin, LOW);
@@ -441,16 +441,16 @@ int BatteriePin = 15;
 // Bootloader: Yes (Uart  0)
 // Baud rate: standard
 #warning "Greif board m328p selected"
-#define mv_Batt_thresh_RedFlash_on_Startup 3750      // optische Warnung beim Einschalten : 3 x rot blinken
+#define mv_Batt_thresh_RedFlash_on_Startup 3750      // visual warning on power-on: blink red 3 times
 String LoggerName = "Greif_board_m328p_test_bed";
 #define OFF_mV_threshold 0 // this is for power supply
 #define wakePin 2         //use interrupt 0 (INT0, port PD2) and run function wakeUp when pin gets LOW. esrem: A3 did NOT work
-#define ledRedPin  6         //rote LED
-#define ledGreenPin 7         //grüne LED
+#define ledRedPin  6         //red LED
+#define ledGreenPin 7         //green LED
 #ifdef include_1wire
 OneWire  ds(5);  //  PortPin für 1Wire BUS 1Wire-BUS, a 4.7K resistor to Vcc is necessary
 #endif
-const int chipSelect = 10; // CS SD Karte
+const int chipSelect = 10; // CS SD card
 #define LEDredOn    digitalWrite(ledRedPin, LOW);
 #define LEDgreenOn  digitalWrite(ledGreenPin, LOW);
 #define LEDredOff    digitalWrite(ledRedPin, HIGH);
@@ -478,16 +478,16 @@ int BatteriePin = 9;
 // Variant 1284P
 // BOD 2.7V
 #warning "Greif board m1284p selected"
-#define mv_Batt_thresh_RedFlash_on_Startup 3750      // optische Warnung beim Einschalten : 3 x rot blinken
+#define mv_Batt_thresh_RedFlash_on_Startup 3750      // visual warning on power-on: blink red 3 times
 String LoggerName = "Greif_board_m1284_test_bed";
 #define OFF_mV_threshold 0  // this is for power supply
 #define wakePin 10         // D2 use interrupt 0 INT0 (DIL pin 16) and run function wakeUp when pin gets LOW
-#define ledRedPin  2         //rote LED     B2
-#define ledGreenPin 3         //grüne LED   B3
+#define ledRedPin  2         //red LED     B2
+#define ledGreenPin 3         //green LED   B3
 #ifdef include_1wire
 OneWire  ds(1);  // B1  PortPin für 1Wire BUS 1Wire-BUS, a 4.7K resistor to Vcc is necessary
 #endif
-const int chipSelect = 4; // B4 CS SD Karte
+const int chipSelect = 4; // B4 CS SD card
 #define LEDredOn    digitalWrite(ledRedPin, LOW);
 #define LEDgreenOn  digitalWrite(ledGreenPin, LOW);
 #define LEDredOff    digitalWrite(ledRedPin, HIGH);
@@ -551,9 +551,9 @@ char TSL2561_is_present = 0;
 
 #ifdef include_MCP3424
 long ADValue; //  MCP3424
-byte gain = 2;            //1,2,4, oder 8 = Verstärkung für das Messsignal 
-byte resADC = 16;         // Auflösung Kanal: 18,16,14 oder 12 Bit 
-int adressADC[] = {0X6A, 0X6C, 0X6E}; // Adressen der ADCc (K1,K2,K3)
+byte gain = 2;            //1, 2, 4, or 8 = gain for the measurement signal 
+byte resADC = 16;         // Channel resolution: 18, 16, 14, or 12 bit 
+int adressADC[] = {0X6A, 0X6C, 0X6E}; // Addresses of the ADCs (Ch1, Ch2, Ch3)
 #endif 
 
 
@@ -1093,10 +1093,10 @@ void setup() {
   Serial.println("es_debug_mode is on");
   #endif  
   pinMode(wakePin, INPUT_PULLUP);               //Set pin D0 as INPUT for accepting the interrupt signal
-                                                // from DS3231 + Interner Pullup setzen
-  pinMode(ledRedPin, OUTPUT);                      //rote LED
+                                                // from DS3231 + enable internal pullup
+  pinMode(ledRedPin, OUTPUT);                      //red LED
   LEDredOff
-  pinMode(ledGreenPin, OUTPUT);                     //grüne LED
+  pinMode(ledGreenPin, OUTPUT);                     //green LED
   LEDgreenOff
 
   batCheck();                                   // Checks if the battery is sufficently charged. Above threshold, it flashes green; below flashes red.
@@ -1133,14 +1133,14 @@ void setup() {
 
 
 #ifdef log_DS3231_temperature
-    headerstr+=Separator+"DS3231_temp";     // Temperatur von der RTC
+    headerstr+=Separator+"DS3231_temp";     // Temperature from the RTC
     sensorcount++;
 #endif
 
 
 
 #ifdef include_BME280_Sensor   
-// Achtung 0x76 und 0x77 sind möglich
+// Attention: i2c addresses 0x76 und 0x77 are possible
   if (bme.begin(&Wire)) {
       bme280_is_present = 1;
     bme.setSampling(Adafruit_BME280::MODE_FORCED, // got to powerdown after measurement, from adafruit  weather monitoring mode
@@ -1284,8 +1284,8 @@ if(tsl.begin())
 
 
 #ifdef include_MCP3424
-  adc(adressADC[0], 1, 1, 12);                  //Die drei ADCs schlafen legen
-  adc(adressADC[1], 1, 1, 12);                  //Der OneShot Mode legt den Baustein nach einer Konvertierung in Sleepmode
+  adc(adressADC[0], 1, 1, 12);                  //Put the three ADCs to sleep
+  adc(adressADC[1], 1, 1, 12);                  //One-shot mode puts the chip into sleep mode after one conversion
   adc(adressADC[2], 1, 1, 12);
 #endif
 
@@ -1402,7 +1402,7 @@ void get_measurements_and_write_to_SD_card() {
     
    
 #ifdef log_DS3231_temperature
-    dataString +=  Separator + String(RTC.getTemp());     // Temperatur von der RTC
+    dataString +=  Separator + String(RTC.getTemp());     // Temperature from the RTC
 #endif
 #ifdef include_BME280_Sensor
 if (bme280_is_present) {
@@ -1447,7 +1447,7 @@ for(int i = 0; i<4; i++)
     {
     if (adt7420_present[i]) { 
           dataString += Separator;
-          dataString += String(readAveragedTemperature(0x48+i)); //adc Funktion
+          dataString += String(readAveragedTemperature(0x48+i)); //adc function
           // adt7420_control(0x48+i, 0xE0); // shutdown 0b11100000
        }
     }
@@ -1470,7 +1470,7 @@ for(int i = 0; i<4; i++)
     //Serial.println("C");
     //Serial.println();
     dataString += Separator;    
-    dataString += String(therm.object(), 2); //adc Funktion
+    dataString += String(therm.object(), 2); //adc function
 	}
   // therm.sleep(); // disabled because wake fails
  }  // finished with single MLX90614 Thermopile
@@ -1570,7 +1570,7 @@ byte cfg;
 	  }
       break;
     case 3:
-	  raw = raw & 0b1111111111111100;  // MAX31850 Achtung: das ist nur für positive Werte korrekt, für negative ist der Fehler 3/16°C
+	  raw = raw & 0b1111111111111100;  // Warning: this is only accurate for positive values; for negative values, the error is 3/16°C
       break;
      default: ;
   }
@@ -1586,12 +1586,12 @@ byte cfg;
   //Serial.print(celsius);
   //Serial.print(Separator);
   dataString += Separator;  
-  dataString += String(celsius); //adc Funktion
+  dataString += String(celsius); //adc function
   } // block for valid CRC
 
 }  // finished  with all 1Wire Sensors
     // Serial.println("No more addresses.");
-    // Serial.println();            //Zeilenende
+    // Serial.println();            //End of line
     ds.reset_search();
     delay(250);
 } // 1-Wire very end
@@ -1622,20 +1622,20 @@ byte cfg;
 #endif
 
 #ifdef include_MCP3424
-    // ADCs auslesen und Datenstring erstellen
-     for (int k = 0; k < sizeof(adressADC) / 2; k++)                 //Bei M0 geteilt durch 4, da int 4Byte hat. Beim Arduino durch 2 teilen!
+    // Read ADCs and create data string
+     for (int k = 0; k < sizeof(adressADC) / 2; k++)                 //Divided by 4 on M0, since int is 4 bytes. Divide by 2 on Arduino! Arduino durch 2 teilen!
     {
       for (int i = 1; i < 5 ; i++)                                  // CH1-4 abfragen
       {
         dataString += Separator;
-        dataString += String(digit2uV((adc(adressADC[k], i, gain, resADC)), gain, resADC)); //adc Funktion
+        dataString += String(digit2uV((adc(adressADC[k], i, gain, resADC)), gain, resADC)); //adc function
       }
       // dataString += Separator;
     } 
 #endif    
 
     SdFile::dateTimeCallback(dateTime); // for right time stamp on file
-    File dataFile = SD.open(FILENAME, FILE_WRITE);              // Datensatz auf SD Karte schreiben
+    File dataFile = SD.open(FILENAME, FILE_WRITE);              // Write data record to SD card
     if (dataFile) {
       dataFile.println(dataString);
 #ifdef serial_verbose
@@ -1653,7 +1653,7 @@ delay(200); // without this delay serial data get scrambled by premature sleep. 
     GOTO_SLEEP
 #endif
 #ifdef RedLedOn_for_low_power
-    LEDredOn                          // Als Debughilfe LED einschalten - nur für Demo!!
+    LEDredOn                          // Turn on LED as debugging aid - for demo only!!
 #endif
 
   }
@@ -1692,14 +1692,14 @@ long adc(byte adr, byte channel, byte gain, byte resolution)
   byte Config, sign;
 
 
-  if (resolution == 18)  Config = 0x8c;               // Auflösung einstellen
+  if (resolution == 18)  Config = 0x8c;               // Set resolution
   if (resolution == 16)  Config = 0x88;
   if (resolution == 14)  Config = 0x84;
   if (resolution == 12)  Config = 0x80;
-  if (channel == 2 ) Config = Config | 0x20;          // Kanal einstellen
+  if (channel == 2 ) Config = Config | 0x20;          // Set channel
   if (channel == 3 ) Config = Config | 0x40;
   if (channel == 4 ) Config = Config | 0x60;
-  if (gain == 2) Config = Config | 0x1;               //Vorverstärker einstellen
+  if (gain == 2) Config = Config | 0x1;               //Set preamplifier (gain)
   if (gain == 4) Config = Config | 0x2;
   if (gain == 8) Config = Config | 0x3;
   //mySerial.println(Config,BIN);
@@ -1709,7 +1709,7 @@ long adc(byte adr, byte channel, byte gain, byte resolution)
   Wire.endTransmission();                           // stop transmitting
 
 
-  do {                                              // ADC Werte auslesen
+  do {                                              // Read ADC values
     if (resolution == 18) {
       //delay (270);
 
@@ -1726,35 +1726,35 @@ long adc(byte adr, byte channel, byte gain, byte resolution)
       byte2 = Wire.read();
       Config = Wire.read();
     }
-  } while ((Config & 0x80) == 0x80);             //Prüfen ob Wandlung schon ein neuer Wert anliegt
+  } while ((Config & 0x80) == 0x80);             //Check if a new converted value is already available
 
 
-  if (resolution == 18) {                        // Vorzeichen prüfen und Digits berechnen bei 18 Bit
+  if (resolution == 18) {                        // Check sign and calculate digits for 18-bit
     sign = byte1 >> 7;
     byte1 = (byte1 & 3);
 
     ADVal = (byte1 * 65536) + (byte2 * 256) + byte3;
-    if (sign == 1) ADVal = ADVal - 262144; // wenn Ergebnis negativ
+    if (sign == 1) ADVal = ADVal - 262144; // if result is negative
   }
 
   if (resolution == 16) {
-    ADVal = (byte1 * 256) + byte2;               // Vorzeichen prüfen und Digits berechnen bei 16 Bit
+    ADVal = (byte1 * 256) + byte2;               // Check sign and calculate digits for 16-bit
     if (ADVal > 32767) ADVal = ADVal - 65536;
   }
-  if (resolution == 14) {                         // Vorzeichen prüfen und Digits berechnen bei 14 Bit
+  if (resolution == 14) {                         // Check sign and calculate digits for 14-bit
     sign = byte1 >> 5;
     sign = sign & 1;
     byte1 = (byte1 & 0x1F);
     ADVal = (byte1 * 256) + byte2;
-    if (sign == 1) ADVal = ADVal - 8192; // wenn Ergebnis negativ
+    if (sign == 1) ADVal = ADVal - 8192; // if result is negative
   }
 
-  if (resolution == 12) {                         // Vorzeichen prüfen und Digits berechnen bei 12 Bit
+  if (resolution == 12) {                         // Check sign and calculate digits for 12-bit
     sign = byte1 >> 3;
     sign = sign & 1;
     byte1 = (byte1 & 0x1F);
     ADVal = (byte1 * 256) + byte2;
-    if (sign == 1) ADVal = ADVal - 2048; // wenn Ergebnis negativ
+    if (sign == 1) ADVal = ADVal - 2048; // if result is negative
   }
 
   return (ADVal);
@@ -1762,8 +1762,8 @@ long adc(byte adr, byte channel, byte gain, byte resolution)
 
 
  long digit2uV(long digit, byte gain, byte resolution)
-// Spannung (in nV) wird aus Digitanzahl, Verstärkung und der Auflösung berechnet
-// Zurückgegeben werden uV
+// Voltage (in nV) is calculated from digit count, gain, and resolution
+// Returned in µV
 {
   long nV;
   if (resolution == 18) nV = 15625 * digit / gain;

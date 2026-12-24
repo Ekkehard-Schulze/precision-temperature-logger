@@ -175,13 +175,13 @@ String Separator = "\t";                              // .tsv .csv table separat
 // https://github.com/adafruit/Adafruit-DS3231-Precision-RTC-FeatherWing-PCB
 // https://learn.adafruit.com/adafruit-ds3231-precision-rtc-breakout/                                        
 #warning "Adafruit Feather Logger m32u4 selected"
-#define mv_Batt_thresh_RedFlash_on_Startup 3750      // optische Warnung beim Einschalten : 3 x rot blinken
+#define mv_Batt_thresh_RedFlash_on_Startup 3750      // visual warning on power-on: blink red 3 times
 String LoggerName = "TMP117_logger_1";
 #define OFF_mV_threshold 3500  // this is for LiION
 #define wakePin 0         //use interrupt 2 (pin 0) and run function wakeUp when pin 0 gets LOW
 #define ledRedPin 13         //red LED
 #define ledGreenPin 8         //green LED, manually re-wired for power saving, originally 7 = SPI Clk
-const int chipSelect = 4; // CS SD Karte
+const int chipSelect = 4; // CS SD card
 #define LEDredOn    digitalWrite(ledRedPin, HIGH);
 #define LEDgreenOn  digitalWrite(ledGreenPin, HIGH);
 #define LEDredOff    digitalWrite(ledRedPin, LOW);
@@ -211,12 +211,12 @@ int BatteriePin = 9;
 // Bootloader: Yes (Uart  0)
 // Baud rate: standard                                 
 #warning "Openlog m328p selected"
-#define mv_Batt_thresh_RedFlash_on_Startup 3730      // optische Warnung beim Einschalten : 3 x rot blinken
+#define mv_Batt_thresh_RedFlash_on_Startup 3730      // visual warning on power-on: blink red 3 times
 String LoggerName = "Openlog_1";
 #define wakePin 2         //use interrupt 0 (INT0, port PD2) and run function wakeUp when pin gets LOW. rem: A3 did NOT work
 #define ledRedPin  9        //actully blue LED in original design, rewire PCB! 13->9, originally pin 13, which is SPI clk, not good for low power
 #define ledGreenPin 5         //green LED
-const int chipSelect = 10; // CS SD Karte
+const int chipSelect = 10; // CS SD card
 #define LEDredOn    digitalWrite(ledRedPin, HIGH);
 #define LEDgreenOn  digitalWrite(ledGreenPin, HIGH);
 #define LEDredOff    digitalWrite(ledRedPin, LOW);
@@ -432,10 +432,10 @@ void setup() {
   Serial.println("es_debug_mode is on");
   #endif  
   pinMode(wakePin, INPUT_PULLUP);               //Set pin D0 as INPUT for accepting the interrupt signal
-                                                // from DS3231 + Interner Pullup setzen
-  pinMode(ledRedPin, OUTPUT);                      //rote LED
+                                                // from DS3231 + enable internal pullup
+  pinMode(ledRedPin, OUTPUT);                      //red LED
   LEDredOff
-  pinMode(ledGreenPin, OUTPUT);                     //grüne LED
+  pinMode(ledGreenPin, OUTPUT);                     //green LED
   LEDgreenOff
 
   batCheck();                                   // Checks if the battery is sufficently charged. Above threshold, it flashes green; below flashes red.
