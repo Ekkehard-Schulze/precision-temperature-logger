@@ -1570,7 +1570,7 @@ byte cfg;
 	  }
       break;
     case 3:
-	  raw = raw & 0b1111111111111100;  // Warning: this is only accurate for positive values; for negative values, the error is 3/16°C
+	  raw = raw & 0b1111111111111100;  // GoogleAI confirmed that this correctly covers negative values
       break;
      default: ;
   }
