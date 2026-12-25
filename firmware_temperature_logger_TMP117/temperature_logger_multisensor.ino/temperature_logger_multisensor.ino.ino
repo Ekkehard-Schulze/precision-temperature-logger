@@ -1623,7 +1623,7 @@ byte cfg;
 
 #ifdef include_MCP3424
     // Read ADCs and create data string
-     for (int k = 0; k < sizeof(adressADC) / 2; k++)                 //Divided by 4 on M0, since int is 4 bytes. Divide by 2 on Arduino! Arduino durch 2 teilen!
+     for (int k = 0; k < sizeof(adressADC) / 2; k++)                 //Divided by 4 on M0, since int is 4 bytes. Divide by 2 on Arduino!
     {
       for (int i = 1; i < 5 ; i++)                                  // CH1-4 abfragen
       {
